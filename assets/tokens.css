@@ -1,0 +1,138 @@
+/* ───────────────────────────────────────────────────────────────
+   SELLECT INTELIGÊNCIA · TOKENS v1.0
+   Fonte da verdade: 04-metodologia/01-branding/04-visual/tokens.json
+   Não editar diretamente · regenerar a partir do tokens.json
+   ─────────────────────────────────────────────────────────────── */
+
+:root {
+  /* COR · INK (preto signature · viés magenta 1pt) */
+  --c-ink: #010001;
+  --c-ink-2: #0A0A0F;
+
+  /* COR · PAPEL (off-white quente) */
+  --c-paper: #F2F2F2;
+  --c-paper-2: #E8E8E8;
+
+  /* COR · SIGNATURE (steel + gold + silk) */
+  --c-steel-deep: #0B1320;
+  --c-steel-mid:  #1E2A3D;
+  --c-gold-matte: #7A6A45;
+  --c-ink-silk:   #0A0608;
+
+  /* GRADIENT signature 135deg · INEGOCIÁVEL */
+  --grad-signature: linear-gradient(135deg, #0B1320 0%, #1E2A3D 35%, #7A6A45 70%, #0A0608 100%);
+
+  /* COR · ESTADO */
+  --c-focus: #7A6A45;
+  --c-disabled: rgba(1, 0, 1, 0.38);
+  --c-divider: rgba(1, 0, 1, 0.08);
+  --c-divider-inv: rgba(242, 242, 242, 0.12);
+
+  /* SUPERFÍCIES por regime */
+  --bg-v1: var(--grad-signature);     /* regime 1 · institucional preto+metal */
+  --bg-v2: var(--c-paper);            /* regime 2 · light paper · leitura longa */
+  --bg-v3: var(--c-ink);              /* regime 3 · dark ink brutal · editorial */
+  --text-on-v1: var(--c-paper);
+  --text-on-v1-soft: rgba(242, 242, 242, 0.7);
+  --text-on-v2: var(--c-ink);
+  --text-on-v2-soft: rgba(1, 0, 1, 0.6);
+  --text-on-v3: var(--c-paper);
+  --text-on-v3-soft: rgba(242, 242, 242, 0.55);
+
+  /* TIPOGRAFIA · famílias */
+  --ff-display: 'Ganieo', 'Times New Roman', Georgia, serif;
+  --ff-body: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+
+  /* TIPOGRAFIA · pesos */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* TIPOGRAFIA · escala (mobile-first values · desktop sobe via media query) */
+  --fs-display-xxl: clamp(48px, 8vw, 76px);
+  --fs-display-xl:  clamp(40px, 6vw, 60px);
+  --fs-display-lg:  clamp(34px, 5vw, 48px);
+  --fs-display-md:  clamp(28px, 4vw, 38px);
+  --fs-display-sm:  clamp(24px, 3vw, 30px);
+  --fs-heading-lg:  24px;
+  --fs-heading-md:  20px;
+  --fs-body-lg:     18px;
+  --fs-body-md:     16px;
+  --fs-body-sm:     14px;
+  --fs-caption:     12px;
+  --fs-button:      14px;
+
+  /* SPACING · escala de 4 */
+  --s-0: 0;
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* RADIUS */
+  --r-none: 0;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-2xl: 24px;
+  --r-full: 9999px;
+
+  /* SHADOW */
+  --sh-sm: 0 1px 2px rgba(1, 0, 1, 0.06);
+  --sh-md: 0 8px 24px rgba(1, 0, 1, 0.10);
+  --sh-lg: 0 16px 48px rgba(1, 0, 1, 0.16);
+  --sh-signature: 0 32px 96px rgba(11, 19, 32, 0.35);
+
+  /* MOTION · duração */
+  --dur-instant: 100ms;
+  --dur-fast: 240ms;
+  --dur-base: 320ms;
+  --dur-slow: 480ms;
+  --dur-deliberate: 800ms;
+
+  /* MOTION · easing (Apple) */
+  --ease-apple: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-exit:  cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.5, 1.75, 0.75, 1.25);
+
+  /* LAYOUT */
+  --max-w-container: 1280px;
+  --max-w-prose: 720px;
+  --pad-container-mobile: var(--s-5);
+  --pad-container-desktop: var(--s-7);
+}
+
+/* ───────────────────────────────────────────────────────────────
+   FACES · Ganieo (self-hosted) + Barlow Condensed (Google Fonts)
+   ─────────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'Ganieo';
+  src: url('./fonts/Ganieo-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ganieo';
+  src: url('./fonts/Ganieo-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ganieo';
+  src: url('./fonts/Ganieo-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

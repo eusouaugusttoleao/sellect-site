@@ -1,0 +1,8 @@
+# Force HTTPS · canonical host
+https://www.sellectinteligencia.com.br/* https://sellectinteligencia.com.br/:splat 301!
+
+# Index canonicals (sem trailing slash inconsistente)
+/index.html / 301
+
+# Legacy v0 fallback (caso surja)
+/old/* / 302
