@@ -6,7 +6,7 @@
 
 ## 0 · O que já está pronto (eu fiz)
 
-✅ 6 páginas HTML (Home · Manifesto · Método · Casos · Sobre · Contato)
+✅ 7 páginas HTML (Home · Manifesto · Método · Pacotes · Casos · Sobre · Contato)
 ✅ Design system completo aplicado (Ganieo + Barlow Condensed self-hosted, paleta signature, gradient 135deg)
 ✅ Form de contato funcional (qualifica em 3 perguntas + abre WhatsApp wa.me)
 ✅ Repo público no GitHub: <https://github.com/eusouaugusttoleao/sellect-site>
@@ -81,11 +81,12 @@
 
 ## 5 · Smoke test pós-deploy (5 min)
 
-Abre essas 6 URLs em sequência e checa se carregam:
+Abre essas 7 URLs em sequência e checa se carregam:
 
 - [ ] <https://sellectinteligencia.com.br>
 - [ ] <https://sellectinteligencia.com.br/manifesto/>
 - [ ] <https://sellectinteligencia.com.br/metodo/>
+- [ ] <https://sellectinteligencia.com.br/pacotes/>
 - [ ] <https://sellectinteligencia.com.br/casos/>
 - [ ] <https://sellectinteligencia.com.br/sobre/>
 - [ ] <https://sellectinteligencia.com.br/contato/>
@@ -140,4 +141,4 @@ Quando quiser que eu mexa no site (texto, novas páginas, ajustes), abre esse me
 
 ---
 
-© 2026 Sellect Inteligência · v1
+© 2027 Sellect Inteligência · v1

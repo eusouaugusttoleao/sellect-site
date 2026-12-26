@@ -16,6 +16,7 @@ Site institucional da **Sellect Inteligência**.
 ├── index.html           # Home
 ├── manifesto/           # Carta-aberta SOU SELLECT
 ├── metodo/              # 3 verbos · 4 etapas · stats
+├── pacotes/             # 3 formatos de atuação · base de entregáveis
 ├── casos/               # 3 casos detalhados
 ├── sobre/               # Augustto + ecossistema
 ├── contato/             # Form qualificador → WhatsApp wa.me
@@ -24,7 +25,7 @@ Site institucional da **Sellect Inteligência**.
 ├── _headers             # Security headers + cache (Cloudflare Pages)
 ├── _redirects           # HTTPS canonical (Cloudflare Pages)
 ├── robots.txt           # Indexação aberta
-├── sitemap.xml          # 6 URLs
+├── sitemap.xml          # 7 URLs
 └── assets/
     ├── tokens.css       # Design tokens W3C → CSS vars
     ├── site.css         # Stylesheet principal
@@ -97,4 +98,4 @@ Aplicado em toda página:
 
 ---
 
-© 2026 Sellect Inteligência · Augustto Leão · Balneário Camboriú / SC
+© 2027 Sellect Inteligência · Augustto Leão · Balneário Camboriú / SC
